@@ -1,0 +1,43 @@
+{
+  "work_id": "38719399",
+  "title": "クリスマス｜雪だるまの待ち合わせ・連絡",
+  "creator_listing": "https://store.line.me/stickershop/author/242076/ja",
+  "official_store": "https://store.line.me/stickershop/product/38719399/ja",
+  "checked_date_jst": "2026-12-15",
+  "promotion_history_checked": "No matching work ID in 66 checked GitHub active and legacy reservation records. No assumption made about off-system activity.",
+  "conversation_sticker_source": "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140222/android/sticker.png?v=1",
+  "official_sticker_sources": [
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140217/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140218/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140219/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140220/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140221/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140222/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140223/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140224/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140225/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140226/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140227/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140228/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140229/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140230/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140231/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950140232/android/sticker.png?v=1"
+  ],
+  "chat_is_fictional": true,
+  "status": "verified_material_only_not_publication",
+  "images": [
+    {
+      "path": "stamps/20261216-38719399-01-chat.jpg",
+      "role": "conversation",
+      "bytes": 58955,
+      "sha256": "742afc986c60699d2e7fa7cca841b070f5609e2bdc414c79e3c16c0e53d8a19b"
+    },
+    {
+      "path": "stamps/20261216-38719399-02-catalog.jpg",
+      "role": "catalogue",
+      "bytes": 164160,
+      "sha256": "2eb03e663b3a622cd6784d78b1bf39cd83de84fd546b7c24e380788c68ad41f4"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "work_id": "38719388",
+  "title": "〇〇のように｜年末の忙しさ・大掃除",
+  "creator_listing": "https://store.line.me/stickershop/author/242076/ja",
+  "official_store": "https://store.line.me/stickershop/product/38719388/ja",
+  "checked_date_jst": "2026-12-15",
+  "promotion_history_checked": "No matching work ID in 66 checked GitHub active and legacy reservation records. No assumption made about off-system activity.",
+  "conversation_sticker_source": "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139881/android/sticker.png?v=1",
+  "official_sticker_sources": [
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139881/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139882/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139883/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139884/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139885/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139886/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139887/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139888/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139889/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139890/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139891/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139892/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139893/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139894/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139895/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950139896/android/sticker.png?v=1"
+  ],
+  "chat_is_fictional": true,
+  "status": "verified_material_only_not_publication",
+  "images": [
+    {
+      "path": "stamps/20261216-38719388-01-chat.jpg",
+      "role": "conversation",
+      "bytes": 64528,
+      "sha256": "94546d63dafbc461909ea71323c294931cbbbf88757930c96bb95b2004498c08"
+    },
+    {
+      "path": "stamps/20261216-38719388-02-catalog.jpg",
+      "role": "catalogue",
+      "bytes": 186770,
+      "sha256": "c273d7e24b6517205592772bfc9bc8dae2b179486b7f0d6654296621fccf4bf6"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "work_id": "38717406",
+  "title": "文房具の例え話｜面白い一言・返事ネタ",
+  "creator_listing": "https://store.line.me/stickershop/author/242076/ja",
+  "official_store": "https://store.line.me/stickershop/product/38717406/ja",
+  "checked_date_jst": "2026-12-15",
+  "promotion_history_checked": "No matching work ID in 66 checked GitHub active and legacy reservation records. No assumption made about off-system activity.",
+  "conversation_sticker_source": "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088201/android/sticker.png?v=1",
+  "official_sticker_sources": [
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088201/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088202/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088203/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088204/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088205/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088206/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088207/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088208/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088209/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088210/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088211/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088212/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088213/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088214/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088215/android/sticker.png?v=1",
+    "https://stickershop.line-scdn.net/stickershop/v1/sticker/950088216/android/sticker.png?v=1"
+  ],
+  "chat_is_fictional": true,
+  "status": "verified_material_only_not_publication",
+  "images": [
+    {
+      "path": "stamps/20261216-38717406-01-chat.jpg",
+      "role": "conversation",
+      "bytes": 60213,
+      "sha256": "5c67a108f65bcb7c49b6a518fb13d52a49acbd044492e887d6d642ec04ef7164"
+    },
+    {
+      "path": "stamps/20261216-38717406-02-catalog.jpg",
+      "role": "catalogue",
+      "bytes": 159079,
+      "sha256": "d9d3491a64f39a10da6942c6af9a253cb74071791c822e879c6244734daff239"
+    }
+  ]
+}
