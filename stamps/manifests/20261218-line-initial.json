@@ -1,0 +1,290 @@
+{
+  "schema": 1,
+  "date_jst": "2026-12-18",
+  "source": "LINE STORE creator 242076, sold and listing checked; original stamp images used verbatim in fictional conversation and full catalogue layouts.",
+  "history": "Available October–November promotion ledgers and November–December direct queues checked for exact work IDs; no prior matches for these five.",
+  "items": [
+    {
+      "id": "37239959",
+      "official": "https://store.line.me/stickershop/product/37239959/ja",
+      "source_art": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639625/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639626/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639627/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639628/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639629/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639630/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639631/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639632/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639633/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639634/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639635/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639636/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639637/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639638/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639639/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639640/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639641/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639642/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639643/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639644/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639645/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639646/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639647/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639648/android/sticker.png?v=1"
+      ],
+      "source_sha": [
+        "c56d8006527239232a482fd741887de2e71303bd0b7eb1268ea4213c854f4afe",
+        "d01b12daf8f8cb9a0acebb954d2df6afa04acea4b9f1d754c36006a50243a9e0",
+        "20cc43a9eefac5eb5e21cc83ab060e7958ff6e0d5407cfcf0d849c697592be9b",
+        "7c2dddcf1b419f60368372ff22e0ee3b66b5eeb2352e608ed481bf456e249983",
+        "5c8d554a76d07216049741a1bb5ea62d3c27afac7b30ac9576adc5bdf5dcf277",
+        "e60c7c5eda8f9ef31a218c9e3041a83ca4bb9aa024894079a9f8afc3f9a8cf73",
+        "ce6acdd4116ae0299d343021538c63d33b4d134ce56819d7b0057ee83d439f05",
+        "1a22d2fea67b8e44c1df661faef5db7b828e864ca81a87a21b6d35deb29ffb08",
+        "3345d0b7623d4fc4bff65445815decaa5d5750401805edd84fb7de5e562dba4f",
+        "c52b3062e444a208e95058587b8f800f19fd57d14541ff2d534a4376a2ed3c0e",
+        "8c3051f2eaefc7599bc17ad59df3f92b1e6cb8007e11a1f00c6d0f35aa967e28",
+        "a97eda466e3f450c375af8f67e145ef9ef5f84065ea3db3681d096f80ebb8072",
+        "313ef402ae9d511b7ea908fca48e760baeef3e30a77e0b4020808b0fc3186b75",
+        "8c494089294d064ed27bb59e6fe10a0d852613d9a4476d148705e7af79900680",
+        "8fb1f3e049892724caf9c451a8a710799a1091b9e9f84f840cd800e46f9264a6",
+        "3172efe9420e3ce0694b49a57e964f5da0128e26f55fabec1b365d9d3615d279",
+        "aa9f9b03217f61e14550dcf2b425b3eb8f4a42a2c70c4fe5518ef1f1c583c831",
+        "95d07be84c5b9837e4e7bd7bbbb661b3997acd642652c21f7f1a78b3cdd79118",
+        "dc75a6f16a3bd40ff8b9a4a3aa8926c6d8c874c069c43022c56a6d7e6a7913a1",
+        "7fbdca9ea97fb587c0de8cf255298a06b3ee7bb8ead17a41a874280b2d4e0dcd",
+        "3799c26dd9a1ca3b905d7fbfe7e8f4a3de814f3dfb33cc3be3be4e01d4ce9413",
+        "71604eea45bb8dde728032942a2a379fc95ef6bee40f9009622d085a4b186e1b",
+        "97cf4a50990ce0e0961fee7b42f6d4671d371ba649aa87ababc79e3bfa0ec7f7",
+        "21cda25f3308506242e326b1f6a215f7c12b148f5c8b52437fe67e3f1234c139"
+      ],
+      "assets": [
+        {
+          "name": "37239959-chat.jpg",
+          "sha256": "22cf2225e5c5c4a5e1df5eafbf1ad4cd9414b4fcbedd16da29f17c672b42638a"
+        },
+        {
+          "name": "37239959-catalog.jpg",
+          "sha256": "1bca724b411d6e9341b0dca0227cf0b44a079ca9b7a9bf48bc37efa9f4e8a696"
+        }
+      ]
+    },
+    {
+      "id": "37239947",
+      "official": "https://store.line.me/stickershop/product/37239947/ja",
+      "source_art": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639297/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639298/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639299/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639300/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639301/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639302/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639303/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639304/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639305/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639306/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639307/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639308/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639309/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639310/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639311/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/913639312/android/sticker.png?v=1"
+      ],
+      "source_sha": [
+        "74b135abb97f99afeae4a0839d60d784447a9d1c978a297dc3352607fca0a856",
+        "2c73b10d119399178d9b127acf8c9ebc74246a9ef39f7a1fe25fcb1f7e754928",
+        "4ec7726aa28ae26e12cb4d779106488bac38bc71627025492a1b0dfd5766c01a",
+        "ff8e5df42b1b1aa1cf2d6ed2f0ad3ccc3810b1ad3756814ceb0e596c0f0d46cc",
+        "dcab935359b119607eb30169aeac8c720a372ea3266970608ceccf68e5819625",
+        "644332d410527c86ba749128f5d0e285a3e1c367a3bd564547c9a0fd3e8828d2",
+        "e72b11a2e4539bfddfb8cf0bbb42723fa13d8fc6ff1f1166624cab4d670100dc",
+        "6b4eadde272860553fd4dd6dddaf4921b1d925dd0c663de42dc322086e689cca",
+        "123dfabbc05c8057f43849a6ad214a64a81228ade1b3f615d5183d71183b4fd2",
+        "cceb2082ce819e71b1e379d5ffde63c8cc9b270f4b94b07613c0a9dbd5e70111",
+        "65a3b15344a201eb4c46b9d8cf1491694334081f8ba11750af5f0ad43c89cc92",
+        "a5cfefbca7004ee5e9a25ac043372c83764cbab997d3f5c46059ad4d07173e80",
+        "1d6c4d7bdbcb0b32ae9a77cf2ad5bec5fb197361e97abe660b5f1c641411d7ef",
+        "e63a445acebf72b22155008303787a01be46978256d7f4bc35e954a705e1ce02",
+        "a03ab5a37359ea81486d754c5cd84874c82e8fb53d955e129848434d585dc894",
+        "8bc9f4e28da6bad3eef7dfb5ec1b9bca3395527b539e67701fc5c4bcac618fe3"
+      ],
+      "assets": [
+        {
+          "name": "37239947-chat.jpg",
+          "sha256": "16449d8b1dc5b3c038c9291cffc349c959e611ed539c8637c2100b5ef043b568"
+        },
+        {
+          "name": "37239947-catalog.jpg",
+          "sha256": "8c1cedbdea7a355054c75eacb876f99cf63ea87e20b23b9de816b138d2aec70d"
+        }
+      ]
+    },
+    {
+      "id": "37142628",
+      "official": "https://store.line.me/stickershop/product/37142628/ja",
+      "source_art": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321129/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321130/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321131/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321132/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321133/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321134/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321135/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321136/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321137/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321138/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321139/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321140/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321141/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321142/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321143/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911321144/android/sticker.png?v=1"
+      ],
+      "source_sha": [
+        "5bd01c96bbbf9a3e9c6ebf4839cc35df809b3601c93fbe65d5268dcf986b94cf",
+        "0eb960ada19121efea11a390aea2bf9329421488f9a77b117718f5c7bfe270b1",
+        "3505b3e3bbda14922a29dd40a15f711d73090947878320d634c809e480196659",
+        "27fcb7d16e5af07c34dfc53756b9b0101b8af4f7279fc205e7d553634217dc4c",
+        "f211045c87dbd3ddb9ef15522de383a2bfa2046ae042c35540654f0ca2fa6753",
+        "69c7315541000312e6406c589960e492d2c8d41fcb165737094dadc259506cf2",
+        "0615d26a479bc745886bd7bad729da6cb82470b04a6a67be75def9fdb18fe0f7",
+        "22c1eba49dad8ea7c1e9d2da233ebc3c9eb732f827af910160a83e11191bec74",
+        "8e66597368c51aac01aad893f5e91289874be1df98d5342401cc8f0c952dc389",
+        "476cf817d590fc348ab2211112776b9bc2d914595c5917ccff84a9104a829c92",
+        "6ef8d45bdcc446c60c697210eb3c9a44167edd9132e33672e5985f9014b51d87",
+        "da0c67a750a7a32ffa3b3eb1c3ece9d654aeab3faeae3abbe03fc94bbc7e423a",
+        "64879a854768f031d9032c02b3cf957c3c27d4936f43dc8e4972e68e70b19a2e",
+        "e4a3fc2e96f12addff020b94903e5ca91d2e4e1a37440a07c2a2339eafd87c15",
+        "eef35c32eac5162df72abe25d65e527dd2649d7a54f597af0bd70ffbf8895eac",
+        "ac4abcd484bfa3cd0fe81037ae14c31dc221c2a3ee47e23d9081882cd14bd8f7"
+      ],
+      "assets": [
+        {
+          "name": "37142628-chat.jpg",
+          "sha256": "f98b0ec90862be9987b022694c4f36dbd934efadbef39bbaf4ccccdb3099cb54"
+        },
+        {
+          "name": "37142628-catalog.jpg",
+          "sha256": "4972e4dbeb092becf01077f098ac8a24d6c4faf5dec21836a9847770f9b1a592"
+        }
+      ]
+    },
+    {
+      "id": "37103696",
+      "official": "https://store.line.me/stickershop/product/37103696/ja",
+      "source_art": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410337/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410338/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410339/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410340/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410341/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410342/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410343/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410344/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410345/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410346/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410347/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410348/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410349/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410350/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410351/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/910410352/android/sticker.png?v=1"
+      ],
+      "source_sha": [
+        "449876442476c45c4cf6d098078238129db162bf99afc157aff65afd53149ade",
+        "3b686e9caa4d3fde3302a5af013347dbdcc63da1a8b7a9e8ad931577ae0da628",
+        "90cc942a04816c7e902e79299dc2c3c9d9611bd88aa6cca40f013e8febb0a11b",
+        "9d02c7f7f66b1383a4182a4e1995846cbf0d37f620bc160c2e7ad04fc4719c05",
+        "13d5a4bec6386b14f825f07f4979df1ad82d7b6730c7624fd64c610d40ecf5a7",
+        "fea85cad992e526a255014eccf5e5ac3809b85120a597483dfe0e565d4f4ed03",
+        "d9e6df3600609c1b4546faedd35781216d450d5c749519ccdc3141fdbab9cbd2",
+        "06e8dce05b1cd932f4f668db271a053ca343b937b68f66c6e061f0b89793ea0a",
+        "9fa3b91cd514a1776b55ade323645f2ec45f3c26d94b091765b37ec7894b48eb",
+        "be4b8fe4313a983fb797fb104c9a3189497d73c38b30aaaeca361d7ca0fca4ea",
+        "c1c471bb7d05665d897912745fff729d0212aa31c8e508600f64c99d622381af",
+        "35ed01f64eddd692f0106b306962e10e380f766c42f606b091a6c960d7bb5317",
+        "4750496243037cfc82a0850a941e248d6ad500cb8b0f9dbe256ca2b0a9ed3014",
+        "5a983a99fb17f3ac1aa93977b4aa74ff25fd1e670f4b024074fd5b886b3d5833",
+        "fa81f91fa4013295294253dfe755c169b3185608cf0a8a7a92abbb9e7b7a2dc4",
+        "e682eccc11f3decd8ea75aa21719e7f2bd09bd98cad7614b90f5d212af1c66b4"
+      ],
+      "assets": [
+        {
+          "name": "37103696-chat.jpg",
+          "sha256": "ba78000bb2152340e703b71d55453876a2277516e5da604a2ec40d5dda34c470"
+        },
+        {
+          "name": "37103696-catalog.jpg",
+          "sha256": "b509e64adad1fae5f26088bbca3dd8d6f5cca66f25471d31d128c0803a6e4059"
+        }
+      ]
+    },
+    {
+      "id": "37167917",
+      "official": "https://store.line.me/stickershop/product/37167917/ja",
+      "source_art": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909241/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909242/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909243/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909244/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909245/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909246/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909247/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909248/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909249/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909250/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909251/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909252/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909253/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909254/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909255/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909256/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909257/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909258/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909259/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909260/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909261/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909262/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909263/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/911909264/android/sticker.png?v=1"
+      ],
+      "source_sha": [
+        "290777314b3125a40d0e17f0281328a0e1760ee47c9928e797b35ee04559de31",
+        "f29d564160ab45682d178bbccbffd2457af3283548bf25bc233ada9893c2518a",
+        "3cf6a82f4f50ed878943e5ec184c2ec10d24e60c8aa7adcaa2c742ad687df728",
+        "acd70d0e04c3d77e9caadded59be9856f2144a5c8302c563948c10297fb77d3f",
+        "58376dd799b53955c5739c88fb0bfc5ca22b3f6667a0d4b256c0943521935fe1",
+        "33abea0726791385291ebb7977b45145ec30dd045853714f07b536cb5186cc71",
+        "391853d14c3c515027120471263aa875deb25911dcec9eb6c9c4f7580980098d",
+        "7ca823b8211b372c9b8ca138e223d1089bfd3a1c3941f33de7f999ecb2a9ce90",
+        "ee2e2f3d64fb36c49318a4b84820110e9612a3f4a364d86831bb5fc02fa0ab92",
+        "042e121ba86c2d090a27de360be0abadf06cc8901512481400ddc70063ed9d5d",
+        "3ee1ba19bb95882dd3dbb146a40926021de35b13357951a977df0fa196e60859",
+        "ea4c78a770701d7006f8674f49f6188d88fd1a16d3ae743f064c4bc8ebb6a7de",
+        "c9a4766a346fd9ea48b2b67526e9a39f423c7c4d1259d6c6d41a6107451e6058",
+        "d2215e416a63c18e2def46f6f7b96335b0278f33b0046c73c32c2d063dab9786",
+        "98de9cb5e1188b18723743a4d92b1d30903afe8e9098e9f455e2204514b0a444",
+        "aa8a5daeafba4ca9c5d5a148d8ff4c2806e0f322cab9da4417c0cd92ba169111",
+        "8af6c9145050f2aa218baab117316d1f8a71b5d57ecbe3b43075e3648c1bc21e",
+        "caf824b31db54047f99b902324eb90343dbe8ddfdad0429622694245bac62b2d",
+        "4687e96e629ab644e2282861a75a1bac162a836beee9c389fb58040df1d41531",
+        "dce8bbb679d5198c52b4b15852caead3931a793425c5206c98c0f3fb82460b5d",
+        "f55085ac6a47a9e9555b1c5b4ff559a7d6f2df8204413d18ddba3a6e6b716256",
+        "867a7818487faf515d0ea38bd3177f27065bd98d64e9cfc23a99de7d4c2fdd68",
+        "5f574682d2f1452945a52d52275185421e90f89e02288601dce577a63ea82c5d",
+        "d03bd8780ec26e07f7b789f4a57e144a9d054d766030f514843aa259f8a8f530"
+      ],
+      "assets": [
+        {
+          "name": "37167917-chat.jpg",
+          "sha256": "3de600e532c024ea5816f5dd50295beed4b01520715bdf1f2a7e0aa2c18b202f"
+        },
+        {
+          "name": "37167917-catalog.jpg",
+          "sha256": "c252a05ddb10e95ee91f8d2a11a67cb9660b746cbb6c92b5f1d41b38e1ebb60c"
+        }
+      ]
+    }
+  ]
+}
