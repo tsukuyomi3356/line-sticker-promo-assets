@@ -1,0 +1,1581 @@
+{
+  "date_jst": "2026-12-29",
+  "owner_creator_id": "242076",
+  "creator_listing": "https://store.line.me/stickershop/author/242076/ja",
+  "source": "Official owner store listing pages 1–6 and per-work purchase pages; official actual static sticker PNGs; fictional conversation examples only; no altered sticker art or unrelated assets.",
+  "history_check": {
+    "direct_and_manual_paths": 120,
+    "files_found": 27,
+    "not_found": 93,
+    "old_catalog_sha": "376a838cf46f1467214545c8051a5fa03e104299",
+    "ledger_sha": "1ca8561f8b003b7825617188fd41f3b2b17f2058",
+    "note": "No candidate appeared in the checked reservation, promotion, or old conversation catalogs. Older uncovered publication history is not assumed absent."
+  },
+  "works": [
+    {
+      "id": "39105638",
+      "title": "ハムスターの褒め言葉",
+      "author": "ネタさま",
+      "description": "褒め言葉いっぱいのハムスター。応援や感謝、喜びを伝える40個のスタンプです。",
+      "official_store": "https://store.line.me/stickershop/product/39105638/ja",
+      "asset_count": 40,
+      "assets": [
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074105/android/sticker.png?v=1",
+          "source_id": "960074105",
+          "sha256": "fbfcab6da997c1e2d3fb20a9501cfe28dcd448d9c67a2d72e9eef92d82c58152",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 1
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074106/android/sticker.png?v=1",
+          "source_id": "960074106",
+          "sha256": "3005964081b6de11e5d5d0833c03704fc0e8e4ef13457d168c6194b3c129d1c6",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 2
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074107/android/sticker.png?v=1",
+          "source_id": "960074107",
+          "sha256": "9cd5e328836fe43d200f3bb5f3acf16abdd7aa13139f060f5bb943c8ea167408",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 3
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074108/android/sticker.png?v=1",
+          "source_id": "960074108",
+          "sha256": "ddb361b34a4aa8761b32279a688130b98d904a23302010f9b4902a608eb879c0",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 4
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074109/android/sticker.png?v=1",
+          "source_id": "960074109",
+          "sha256": "435a26e43ec55b4e6553dbc70863ccefa50760cf264ebf7e3a4ad0badbcaf52b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 5
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074110/android/sticker.png?v=1",
+          "source_id": "960074110",
+          "sha256": "135c12daad8dcbb89ceb3c0a2f515f19b375a1e1eac22b6fbe75ee58b3849c89",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 6
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074111/android/sticker.png?v=1",
+          "source_id": "960074111",
+          "sha256": "1345c9da32220237623204ab97bb1768259976db3d73f587c8968b986f970086",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 7
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074112/android/sticker.png?v=1",
+          "source_id": "960074112",
+          "sha256": "5eb592ee4ad7bdd521097d5fbb1d8537232e09646863f7da0535a78a7b09eb59",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 8
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074113/android/sticker.png?v=1",
+          "source_id": "960074113",
+          "sha256": "944043f51651701e222ffc561041a777c2a5961c885c90a47fc8cc3629614798",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 9
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074114/android/sticker.png?v=1",
+          "source_id": "960074114",
+          "sha256": "1a1dfb0a2d12d4595bf4f6dd7a9f953c7f216a257b0e23d1f5fb62a8ee9af235",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 10
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074115/android/sticker.png?v=1",
+          "source_id": "960074115",
+          "sha256": "364d974eb0254844d243e5ba988d2e8c1e68671df499578b21d04622ef607302",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 11
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074116/android/sticker.png?v=1",
+          "source_id": "960074116",
+          "sha256": "3830715c6e750dccf1dfa42dac904e630b38ad8cee9e070313b0bf3acc1dc89c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 12
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074117/android/sticker.png?v=1",
+          "source_id": "960074117",
+          "sha256": "c7d203b451ad4268f006529fac76e1da90da70870d0195f41a0dee8d1e253945",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 13
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074118/android/sticker.png?v=1",
+          "source_id": "960074118",
+          "sha256": "03e9a95578404067a62e7f0f5c0beb4fba55f72376c2dee8d07085d61e7c451c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 14
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074119/android/sticker.png?v=1",
+          "source_id": "960074119",
+          "sha256": "661416902792a1e5e9fd81883b46d4fbb0b2697335ef0b94bc429236299446ed",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 15
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074120/android/sticker.png?v=1",
+          "source_id": "960074120",
+          "sha256": "b791f6a37cd2fc0c9d54ee5f49d5012f4c6f18a30f3b8018a871c39fd4cfd98d",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 16
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074121/android/sticker.png?v=1",
+          "source_id": "960074121",
+          "sha256": "d7e20c6e71c2ceafebac38074827baca5c50cca0649a65178632e7625d510520",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 17
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074122/android/sticker.png?v=1",
+          "source_id": "960074122",
+          "sha256": "9d7d0352ac8561c002dc3b676aa80ceb536c1557f104efa92bf8389e64d5ff0b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 18
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074123/android/sticker.png?v=1",
+          "source_id": "960074123",
+          "sha256": "33d958d5a91c363f5c0c7a6b0759ac198096204a689b1e41f20143ae2beb0b82",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 19
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074124/android/sticker.png?v=1",
+          "source_id": "960074124",
+          "sha256": "46e9d8187235cfafd737d667b9ff5f10832e7a6a8dc53c8cf3d98ab7f2fd1d80",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 20
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074125/android/sticker.png?v=1",
+          "source_id": "960074125",
+          "sha256": "e42c612db3e47f805fd6938e296a2888c45435d5419ee5ae448976f3ee1d5db0",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 21
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074126/android/sticker.png?v=1",
+          "source_id": "960074126",
+          "sha256": "da678c729edf1a95d7901881bc1a22ed79e6db6d40b7faff29a32302551630ff",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 22
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074127/android/sticker.png?v=1",
+          "source_id": "960074127",
+          "sha256": "94d08086004f0d70adab219455af5b81a7a0d6b8c7f45e41d8051b4c271a9895",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 23
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074128/android/sticker.png?v=1",
+          "source_id": "960074128",
+          "sha256": "7da2bff4cf2970ef7c66685a592c1282edc4bdd7829cfcc9ba91856276bf9d8f",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 24
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074129/android/sticker.png?v=1",
+          "source_id": "960074129",
+          "sha256": "cd92a4dabcf971042220833afd5648e1ea779028e194e05c4fa0d6adff2a00fe",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 25
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074130/android/sticker.png?v=1",
+          "source_id": "960074130",
+          "sha256": "a658f86aaea41c731a46a9cb7a53756be45157fd472289c132f15ace6beb72a8",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 26
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074131/android/sticker.png?v=1",
+          "source_id": "960074131",
+          "sha256": "15e5c43056ad321c375457cec113bdbd7410084ed4bd2c2dad90756d629f8c3e",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 27
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074132/android/sticker.png?v=1",
+          "source_id": "960074132",
+          "sha256": "eeb4b3c811f04dfecb7d6e660064f715d1d4b3d2b6d9b5b732a1475415ca204b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 28
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074133/android/sticker.png?v=1",
+          "source_id": "960074133",
+          "sha256": "fa114d48b2f5e0d8cf408a240a1d8e921ba486eb18bc61ade691243e84af4ea7",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 29
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074134/android/sticker.png?v=1",
+          "source_id": "960074134",
+          "sha256": "c60b2cb2338918618ca4646982cc56cbe3f1d16b430ab0f43750275bff3c1b81",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 30
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074135/android/sticker.png?v=1",
+          "source_id": "960074135",
+          "sha256": "24d8866677cec4b7028bd4d288793afbbe5175e8668c4cdab3bf127605969886",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 31
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074136/android/sticker.png?v=1",
+          "source_id": "960074136",
+          "sha256": "ec59d8991225add36211e0622fc990b4780376618f1f533fc927fde8b4e938e3",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 32
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074137/android/sticker.png?v=1",
+          "source_id": "960074137",
+          "sha256": "54b35283650ff0822f1734356fac227b4e80f28cc9ee05f583e65de1f36cd7c7",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 33
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074138/android/sticker.png?v=1",
+          "source_id": "960074138",
+          "sha256": "5bccd31671dee0732c890c98292695730a5b3d253699154446e667ce87b327f7",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 34
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074139/android/sticker.png?v=1",
+          "source_id": "960074139",
+          "sha256": "f8d27be6fa72175283dccc696a4313680fa0651f3216f681bceaf03a24387931",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 35
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074140/android/sticker.png?v=1",
+          "source_id": "960074140",
+          "sha256": "78297e1f1ae9986d9169e84a78ca80816abb46b5f548aee0e78df588e4cc28dd",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 36
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074141/android/sticker.png?v=1",
+          "source_id": "960074141",
+          "sha256": "f2ac2bf09bb1b753cd1d826acf0eb15f41cc8a6996fc9c935784f9f2d4333555",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 37
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074142/android/sticker.png?v=1",
+          "source_id": "960074142",
+          "sha256": "2c1e9a04005c31ceb09e1415ec79f9b02bf912cac9144683f8267b502954c5fa",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 38
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074143/android/sticker.png?v=1",
+          "source_id": "960074143",
+          "sha256": "6feb76344103584a186066f74ea2288e04a5934f42291da9503139ca39498d88",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 39
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/960074144/android/sticker.png?v=1",
+          "source_id": "960074144",
+          "sha256": "a7fa45d2fdfb38fadbd67f5f3d1723fc6e8b8875e866bd247e1febb5a92e0a2d",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 40
+        }
+      ],
+      "catalogue_sha256": "846b729617aa34df79b0a682a2802de3a1769cbaad499b3d46bc627af464cad8",
+      "chat_sha256": "9f85256eafe556a17ee63589f27ecb5db13bd443c4c5e954a8a79423ded829db",
+      "example": {
+        "message1": "年内の仕事、無事終わったよ！",
+        "sticker1": 3,
+        "message2": "来年も頑張ってみるね。",
+        "sticker2": 36
+      },
+      "material_state": "prepared",
+      "publication_verified": false,
+      "source_ownership_verified": true,
+      "sale_verified": true,
+      "visual_review": true,
+      "conversation_path": "stamps/20261229-39105638-chat.jpg",
+      "catalogue_path": "stamps/20261229-39105638-catalogue.jpg"
+    },
+    {
+      "id": "39066181",
+      "title": "茶トラ猫の丁寧な短い返信",
+      "author": "ネタさま",
+      "description": "茶トラ猫の丁寧な短い返信40個。確認・連絡・依頼など仕事のやり取りに便利です。",
+      "official_store": "https://store.line.me/stickershop/product/39066181/ja",
+      "asset_count": 40,
+      "assets": [
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113905/android/sticker.png?v=1",
+          "source_id": "959113905",
+          "sha256": "45f15af4385683b8c04a389713af7e51ab8cae0a3af73e0c58172bdb1c1d48c3",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 1
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113906/android/sticker.png?v=1",
+          "source_id": "959113906",
+          "sha256": "0de411f9176e4257cacdfab2a9ffcb6fb599af56e11a9cfb8cf05b5bb375c41c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 2
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113907/android/sticker.png?v=1",
+          "source_id": "959113907",
+          "sha256": "427d286456661723193e26a071e81cc171d779d0f70809ecd0f3875144db99e6",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 3
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113908/android/sticker.png?v=1",
+          "source_id": "959113908",
+          "sha256": "3b10cf56b2b9cae86fa645b08a69dbcb5884b6686fb0c2db8188078bd7df6998",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 4
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113909/android/sticker.png?v=1",
+          "source_id": "959113909",
+          "sha256": "4c4702cfc2ae04f71e275717c141b9756aa3d352dfd055ef361bc7564e7097fd",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 5
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113910/android/sticker.png?v=1",
+          "source_id": "959113910",
+          "sha256": "2c8ad32c00e8dce86a5e4d8a8f9044cd45334c0892e0fbbed136cfee030ad5db",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 6
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113911/android/sticker.png?v=1",
+          "source_id": "959113911",
+          "sha256": "3f78b1ed3b8e4f11844d4e3fdca9dc55c6ad4a45c78253e3f14ea483f3a2ce94",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 7
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113912/android/sticker.png?v=1",
+          "source_id": "959113912",
+          "sha256": "e667144ca270a309081cdaf2e87f15b21e282c60c07ccc080c18d90e2dd8a833",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 8
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113913/android/sticker.png?v=1",
+          "source_id": "959113913",
+          "sha256": "f85291f405ab186a9582cf3228ebd6bf33832cfd05940cbb84b2430786c5ab3c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 9
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113914/android/sticker.png?v=1",
+          "source_id": "959113914",
+          "sha256": "185ed67a8156d3c93efbc2020a8d73d9a4953e289cdda3c4f8cac2af67504b73",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 10
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113915/android/sticker.png?v=1",
+          "source_id": "959113915",
+          "sha256": "404d56e469998d8d9813d2bf195063b1f3153e5c4530cde8ebe58377ca7fc88a",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 11
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113916/android/sticker.png?v=1",
+          "source_id": "959113916",
+          "sha256": "a89995f9df20ff1ae9772ebdbc8bd06c9c99be9d3311efa9d55e5287330e377b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 12
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113917/android/sticker.png?v=1",
+          "source_id": "959113917",
+          "sha256": "46f444ffcd75d79be1a4dee1dd2be0fd5828bf185f75c0df662158d330c5b823",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 13
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113918/android/sticker.png?v=1",
+          "source_id": "959113918",
+          "sha256": "111724147508ab261eb4d07aae9b54de5e4eee552c1ef4c6f550532a4c61a275",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 14
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113919/android/sticker.png?v=1",
+          "source_id": "959113919",
+          "sha256": "9cf407b49f8c0644caab6cf6a30eaa20453e028f933bbb3466a731dee51dc018",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 15
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113920/android/sticker.png?v=1",
+          "source_id": "959113920",
+          "sha256": "cbb55744cd176a052b29e5e86c1a83c76658477a4aeb56c7d815bbaea0688a57",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 16
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113921/android/sticker.png?v=1",
+          "source_id": "959113921",
+          "sha256": "e35356a54400cf7da536fad33e16b8018dceb11d7abe57306d159163cd50d81d",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 17
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113922/android/sticker.png?v=1",
+          "source_id": "959113922",
+          "sha256": "fe1a7ce41ada52b0aba4e5620b5231ebb14ba8220b7e793428e30cabefffad9a",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 18
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113923/android/sticker.png?v=1",
+          "source_id": "959113923",
+          "sha256": "11d6d86114c0fd854ff9bb599776ced36db8dff90cdaa69c0670f0e2fb020a76",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 19
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113924/android/sticker.png?v=1",
+          "source_id": "959113924",
+          "sha256": "d0ed798b4af9af7aee7a5fbe70daaa845c9e6f6deebe4f10d3bd86b07ee291fc",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 20
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113925/android/sticker.png?v=1",
+          "source_id": "959113925",
+          "sha256": "f48bfce2e58644c729765f2950dc52d54d4d85dec02f1cfbffb9555c496ab8b3",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 21
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113926/android/sticker.png?v=1",
+          "source_id": "959113926",
+          "sha256": "6e397c9cfdcb0a61cb64fc755b4fc6f7d077684e443fc22bfb4189932e40af7b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 22
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113927/android/sticker.png?v=1",
+          "source_id": "959113927",
+          "sha256": "031835963be809a03bdefdaa2e221cafd9cdeae969773d54b559913fd1a04682",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 23
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113928/android/sticker.png?v=1",
+          "source_id": "959113928",
+          "sha256": "a60b58fb4546978304168d2033a3719da2701ed1ac8c1557eabf9377fb70cc6b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 24
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113929/android/sticker.png?v=1",
+          "source_id": "959113929",
+          "sha256": "fae0bc41a03651dc4737ff6510ea2673e45ed6c637352bb7677db478a0066963",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 25
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113930/android/sticker.png?v=1",
+          "source_id": "959113930",
+          "sha256": "2f3d1f905b95ee807e1cb36d8bbf9c5599d87545029e5ea6f978bf834de535db",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 26
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113931/android/sticker.png?v=1",
+          "source_id": "959113931",
+          "sha256": "72be3fd13d11fddff65bd7ecad7b2e47e91b3d84631f0ed009aaf616e3ae78e3",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 27
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113932/android/sticker.png?v=1",
+          "source_id": "959113932",
+          "sha256": "f1cc45fa8ec5c45a6cbd22123534014000fcd303b6ae48a8403a3726c98cbf92",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 28
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113933/android/sticker.png?v=1",
+          "source_id": "959113933",
+          "sha256": "98e0306a9e65077e4ec84eba1db97f2e8ac6f86285a24e74eeb7861ff3611bd7",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 29
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113934/android/sticker.png?v=1",
+          "source_id": "959113934",
+          "sha256": "648bed280a3798c50ce146835ae33bb67d5ca2a800e37a3096426d5d9f9b9b19",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 30
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113935/android/sticker.png?v=1",
+          "source_id": "959113935",
+          "sha256": "3258cfc30c38cb434f65de5bd81de925a02067f6e9cc3c1087d5948c474aa000",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 31
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113936/android/sticker.png?v=1",
+          "source_id": "959113936",
+          "sha256": "e0839d60eebf898b4f27e3b2d1ab38679d98f3c3ed112aafd15fbdeb6102c7a9",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 32
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113937/android/sticker.png?v=1",
+          "source_id": "959113937",
+          "sha256": "0cd889c81ac33860bdb35f3d1634f3a06d12f62fea18e2569e053248cdd486d7",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 33
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113938/android/sticker.png?v=1",
+          "source_id": "959113938",
+          "sha256": "53168e75e25f6f9a116ff63a9e32b3ba4e5c8415cc401c208ce8b48e679a414c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 34
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113939/android/sticker.png?v=1",
+          "source_id": "959113939",
+          "sha256": "49d446eb8773949cb0e88f5f121be14fe501efcb985baab48344d3ce83631bdb",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 35
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113940/android/sticker.png?v=1",
+          "source_id": "959113940",
+          "sha256": "649b445515d87375e25824bc3970ca4557b72f27ca4d80f3f82501adc06f7dca",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 36
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113941/android/sticker.png?v=1",
+          "source_id": "959113941",
+          "sha256": "c02720175fa52e47bb3530c3fe017cedf7f65ca5678cc33e3ae2edc3ce200fe6",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 37
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113942/android/sticker.png?v=1",
+          "source_id": "959113942",
+          "sha256": "ec05b2152dc0a1ddd453cae0234847687fe1ad651412d9159d65e761a396fcb6",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 38
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113943/android/sticker.png?v=1",
+          "source_id": "959113943",
+          "sha256": "8dd7479fa3b679455c4f7c0d97d637fd21dccdc20b605539365bd5ca57be6473",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 39
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/959113944/android/sticker.png?v=1",
+          "source_id": "959113944",
+          "sha256": "82e6f7143cd1a5abd54997fa3963874275835468a5bb36f07fbf6060360b42d9",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 40
+        }
+      ],
+      "catalogue_sha256": "c92f8c7fb083af6f20ea1d2cee14703abfd41c418a752edfe493cec397de47ac",
+      "chat_sha256": "0e6a52a28d638a4e5efe344ba04a2e9d1ef19d67151baf56c42a87eef29d2e94",
+      "example": {
+        "message1": "資料を送りました。",
+        "sticker1": 5,
+        "message2": "修正版も共有しておきます。",
+        "sticker2": 4
+      },
+      "material_state": "prepared",
+      "publication_verified": false,
+      "source_ownership_verified": true,
+      "sale_verified": true,
+      "visual_review": true,
+      "conversation_path": "stamps/20261229-39066181-chat.jpg",
+      "catalogue_path": "stamps/20261229-39066181-catalogue.jpg"
+    },
+    {
+      "id": "37644101",
+      "title": "笑いをこらえる返事・爆笑リアクション",
+      "author": "ネタさま",
+      "description": "笑いをこらえたいのに吹き出す面白い返事とリアクション。『真顔のつもり』『声出さずに爆笑』『不意打ちは反則！』など、ネタの返信、電車で笑いを我慢する場面に。",
+      "official_store": "https://store.line.me/stickershop/product/37644101/ja",
+      "asset_count": 16,
+      "assets": [
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398609/android/sticker.png?v=1",
+          "source_id": "923398609",
+          "sha256": "77ae845256cd25475394f1283ba1528a416373856f1affbe85516bf8ab2653bc",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 1
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398610/android/sticker.png?v=1",
+          "source_id": "923398610",
+          "sha256": "2b7290b3422f0795139eef602a15d51feb9172af1985f962d01c5dcc80b0e13e",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 2
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398611/android/sticker.png?v=1",
+          "source_id": "923398611",
+          "sha256": "fe7182e6288375f4e0c850c0c552c38e345a59209ce870ac6cfc8297a0d52da3",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 3
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398612/android/sticker.png?v=1",
+          "source_id": "923398612",
+          "sha256": "9fe24f462ee8aadae4e8695ceb8b19dcc2530b766e4e2e740502603be15af865",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 4
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398613/android/sticker.png?v=1",
+          "source_id": "923398613",
+          "sha256": "a3d114c471723a25ebdb307e8925e28bda6b0e2912326aaa851848e8c5a6237f",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 5
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398614/android/sticker.png?v=1",
+          "source_id": "923398614",
+          "sha256": "76eb4f5ef7f55338c3e5d3fa7f7fabc877c1c5242ad4d91d955d8115990cb11e",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 6
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398615/android/sticker.png?v=1",
+          "source_id": "923398615",
+          "sha256": "5ea49a93c1e4ff9dcc3ecb2a8db48e87cfbb88cc9e4f877188fbba9bec09f1bd",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 7
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398616/android/sticker.png?v=1",
+          "source_id": "923398616",
+          "sha256": "75d0623e4692cbd5772a6eaa5ec0f496945854b943590f931f73d02e35976205",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 8
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398617/android/sticker.png?v=1",
+          "source_id": "923398617",
+          "sha256": "4401f29a19daa79d670699a9af400e7d00facb59304159cde0ba83c03c6929cb",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 9
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398618/android/sticker.png?v=1",
+          "source_id": "923398618",
+          "sha256": "bcdea94c03c1c105889fda94728745e14eabd98bf6ff9be38f7251a289becca2",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 10
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398619/android/sticker.png?v=1",
+          "source_id": "923398619",
+          "sha256": "432beb550f5cfaa1fedecd3abb9eaf6f7add9db63697afa9f70e3b18a701ab88",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 11
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398620/android/sticker.png?v=1",
+          "source_id": "923398620",
+          "sha256": "c3245f14c88b07000207f68ad37a83c8a0ec0b7c3cac350cec0217632406d7bd",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 12
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398621/android/sticker.png?v=1",
+          "source_id": "923398621",
+          "sha256": "0ae18c79c0021a35fcf92953597e4639387785190ff01f38b0e27b61047fe2f8",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 13
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398622/android/sticker.png?v=1",
+          "source_id": "923398622",
+          "sha256": "f2403b0ff07058f6be003f731b59978e56df779b6cb7f92e179e7f414f0f1de8",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 14
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398623/android/sticker.png?v=1",
+          "source_id": "923398623",
+          "sha256": "1e6cbf9446f8bfe7fbf29959f88caa9bc796f89c9321d768c3d9e29383c28d5e",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 15
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923398624/android/sticker.png?v=1",
+          "source_id": "923398624",
+          "sha256": "2caf738006e9f1796c85b750e844c17c71115b1964bf04845e090596ecc0a1d8",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 16
+        }
+      ],
+      "catalogue_sha256": "94b5841b1f2905cad557b666b390986256f32d3d11b4de978177a93fc1012226",
+      "chat_sha256": "a08c65903f203e645759ddb161ebb3884879e0cadee12e6d0a119b4e5c8bd378",
+      "example": {
+        "message1": "さっきの動画、見た？",
+        "sticker1": 16,
+        "message2": "あれ、面白かったよね！",
+        "sticker2": 12
+      },
+      "material_state": "prepared",
+      "publication_verified": false,
+      "source_ownership_verified": true,
+      "sale_verified": true,
+      "visual_review": true,
+      "conversation_path": "stamps/20261229-37644101-chat.jpg",
+      "catalogue_path": "stamps/20261229-37644101-catalogue.jpg"
+    },
+    {
+      "id": "37635392",
+      "title": "銭湯巡りの誘い・お風呂仲間の待ち合わせ",
+      "author": "ネタさま",
+      "description": "銭湯巡りの友達との連絡に。『今日、銭湯行かない？』『何時に集合？』『入口で待ってる！』など、誘い、待ち合わせ、到着、遅刻、タオル確認、入浴後の感想まで。",
+      "official_store": "https://store.line.me/stickershop/product/37635392/ja",
+      "asset_count": 24,
+      "assets": [
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163017/android/sticker.png?v=1",
+          "source_id": "923163017",
+          "sha256": "79164697d42b8996056b3fc4b51019f54b1c6e3c485bae5cf041aa5c45c77064",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 1
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163018/android/sticker.png?v=1",
+          "source_id": "923163018",
+          "sha256": "672498a26aa2e0d142c5455a6df7606d39cfeea5d27f5de692c20d2a87a73333",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 2
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163019/android/sticker.png?v=1",
+          "source_id": "923163019",
+          "sha256": "3862f2ce4566782adce4592ca86502e823248a82a6b0799baa3c66e420cf4b94",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 3
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163020/android/sticker.png?v=1",
+          "source_id": "923163020",
+          "sha256": "9e177bd1da6f843d7799f36dc6593b63a822bfb7916445cef161b2196775f67c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 4
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163021/android/sticker.png?v=1",
+          "source_id": "923163021",
+          "sha256": "7ed8c64c5bda1fb7b311f1b00a5230c1b1cf57386f1300df896a2758c2dd2ea3",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 5
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163022/android/sticker.png?v=1",
+          "source_id": "923163022",
+          "sha256": "427d66fc97635d5673e3a939c8b7c3415e00568f3d3f50fc6416f1db0344659c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 6
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163023/android/sticker.png?v=1",
+          "source_id": "923163023",
+          "sha256": "7d2813e38aee11fcd25a1d1c35d0f4494e3c1f0b5775d0663fad330f92fdae5d",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 7
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163024/android/sticker.png?v=1",
+          "source_id": "923163024",
+          "sha256": "3509456d9e6c530f8970730e2974d4bd1343c9fb428141c4515a25bbf69cdf37",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 8
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163025/android/sticker.png?v=1",
+          "source_id": "923163025",
+          "sha256": "f03aefee02f2d5c7265dfa0ad19ee8acdbf3a1a138e6d03d6334e88fe69db599",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 9
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163026/android/sticker.png?v=1",
+          "source_id": "923163026",
+          "sha256": "9cdca102ae4d1b314bf6f98856858d50699d59bba8a337cc75fa6f38750febc0",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 10
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163027/android/sticker.png?v=1",
+          "source_id": "923163027",
+          "sha256": "0e44d2b37616297cfb002d9fdd620fb5941b98fe747c63fc21ee01c8ff270b87",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 11
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163028/android/sticker.png?v=1",
+          "source_id": "923163028",
+          "sha256": "95c3e155b6659d4833654a88d3e8f3fe4da9030d7fe0f5458872741d5c9ae60f",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 12
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163029/android/sticker.png?v=1",
+          "source_id": "923163029",
+          "sha256": "ebb83ce45070b73028f8ac9d76df62fc03bdf6330f478ab96a64617beb703a07",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 13
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163030/android/sticker.png?v=1",
+          "source_id": "923163030",
+          "sha256": "fe383ca65371cd87ea5697eda809a2d6ec1448680d2b1a561c1c419cfa14a0af",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 14
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163031/android/sticker.png?v=1",
+          "source_id": "923163031",
+          "sha256": "5537ba5dde8f979007d0a7760f8a1165ee2184fde7ba8dc08d99d3d8cd346213",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 15
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163032/android/sticker.png?v=1",
+          "source_id": "923163032",
+          "sha256": "5c0bd49a5a1f14153646699d97d2a8a23bb9dfeccdcaf9e6686cab9eeef94c6d",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 16
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163033/android/sticker.png?v=1",
+          "source_id": "923163033",
+          "sha256": "e03d5c29d10da21057087def5e29c7a64d15d82faaab5d969104bd46203ea2e6",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 17
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163034/android/sticker.png?v=1",
+          "source_id": "923163034",
+          "sha256": "22c43f416cee35fdf3e2a48a8a67b4ed0ace773e5aa7ac0e235e7514b2267af6",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 18
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163035/android/sticker.png?v=1",
+          "source_id": "923163035",
+          "sha256": "3d1633005a64c0eb3d4b7382a1cbcf48e95e6b5fd323891e10af526180003bd2",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 19
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163036/android/sticker.png?v=1",
+          "source_id": "923163036",
+          "sha256": "b957f8c6efff1b8331ae4cc9d6674246aab33c8d99f788e2d4747a3036ce174a",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 20
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163037/android/sticker.png?v=1",
+          "source_id": "923163037",
+          "sha256": "5c0df70020145031f4e7aec9a3bd8e872ef6bb373f853c29821b1bc18d5957e9",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 21
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163038/android/sticker.png?v=1",
+          "source_id": "923163038",
+          "sha256": "8e158d9580d2fa665a43481093002469fb44a09951619d6607f78a0047979864",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 22
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163039/android/sticker.png?v=1",
+          "source_id": "923163039",
+          "sha256": "f012bea603dbaef90ec8c40c8e024c52672c00e23c575646589daf02b430ccd4",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 23
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923163040/android/sticker.png?v=1",
+          "source_id": "923163040",
+          "sha256": "3fbcc17913d6f58199a0758bca398fa510140b813f8dcb21d1c83e498fb4f511",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 24
+        }
+      ],
+      "catalogue_sha256": "214e9df122d33923dcb4f39e49daf009969fd55efed553e1c2dae9045b2aa3b7",
+      "chat_sha256": "72b0e5d0eb96866dc22ca634b105e14bfd2b2a2747a5da8c59983c3a3337b5e1",
+      "example": {
+        "message1": "今日の夕方、時間あるよ。",
+        "sticker1": 1,
+        "message2": "いいね、行こう！",
+        "sticker2": 4
+      },
+      "material_state": "prepared",
+      "publication_verified": false,
+      "source_ownership_verified": true,
+      "sale_verified": true,
+      "visual_review": true,
+      "conversation_path": "stamps/20261229-37635392-chat.jpg",
+      "catalogue_path": "stamps/20261229-37635392-catalogue.jpg"
+    },
+    {
+      "id": "37635386",
+      "title": "図書館スタッフの業務連絡・返却貸出確認",
+      "author": "ネタさま",
+      "description": "図書館スタッフ・司書の業務連絡に。『返却処理、完了です』『予約本を確認します』『書架整理中です』など、貸出、配架、破損確認、企画、閉館点検を同僚へ共有。",
+      "official_store": "https://store.line.me/stickershop/product/37635386/ja",
+      "asset_count": 24,
+      "assets": [
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162873/android/sticker.png?v=1",
+          "source_id": "923162873",
+          "sha256": "49e2cecaa8c89400555ca0adfb8885df329bc71208565599b72ee417b46bfdba",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 1
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162874/android/sticker.png?v=1",
+          "source_id": "923162874",
+          "sha256": "24171189f791ac402da5d3d802b2f73eba49d3e00a349460766516c4841c2f8a",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 2
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162875/android/sticker.png?v=1",
+          "source_id": "923162875",
+          "sha256": "7c870fb172f16fb09d54336f866f3d27fb28734f4d7f12015d3ab130506667d0",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 3
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162876/android/sticker.png?v=1",
+          "source_id": "923162876",
+          "sha256": "0580b697aec8ebfcdd0fdf3bf26264151b26cd9c4f800ed6b689dfed7547b4e2",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 4
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162877/android/sticker.png?v=1",
+          "source_id": "923162877",
+          "sha256": "ae2879298ecf7f7dd203e418134c45ae29a0dd5bd70c2b6dd96b012bcbe5a89e",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 5
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162878/android/sticker.png?v=1",
+          "source_id": "923162878",
+          "sha256": "121fdf2e9f8130ad0337f283f4a0c7f582e26136e605d7ac36cdf8c0dfdceb11",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 6
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162879/android/sticker.png?v=1",
+          "source_id": "923162879",
+          "sha256": "c8963f671e806f4be46595dbdf63dcf07128b4798e5f10c6a37cecaf9db0fd93",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 7
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162880/android/sticker.png?v=1",
+          "source_id": "923162880",
+          "sha256": "c9563288570743429556db628c587468c02d4ea164b91373ca6986dba94ee231",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 8
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162881/android/sticker.png?v=1",
+          "source_id": "923162881",
+          "sha256": "490969eb29f8300a752991c9a2303d96acd837416a81afac191b70d3bd70fdc9",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 9
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162882/android/sticker.png?v=1",
+          "source_id": "923162882",
+          "sha256": "1fb939247aa1dbebc1644ff2a5b243fc632d94899cbc8f8f31c793126e43d763",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 10
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162883/android/sticker.png?v=1",
+          "source_id": "923162883",
+          "sha256": "e87922d9900ec631d078f0846727b819ffb0e30803ae9e911fda37638d13586c",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 11
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162884/android/sticker.png?v=1",
+          "source_id": "923162884",
+          "sha256": "4f995a634575cbcfe7350ac3b189c0469b35481a7d6e82854d674db751f65134",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 12
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162885/android/sticker.png?v=1",
+          "source_id": "923162885",
+          "sha256": "ebfa8d138a4b0265f82028d77865d370f9cf8231e22ae55e5c79eecf641bad8a",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 13
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162886/android/sticker.png?v=1",
+          "source_id": "923162886",
+          "sha256": "adf266feb9e476efcb30b700651f8b0052e667c789a431344c1b4b4f6cdd2fb3",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 14
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162887/android/sticker.png?v=1",
+          "source_id": "923162887",
+          "sha256": "69eeae2bbd61aa321d9634662bf6432012e75ce937a9543e8cdb17325d206e65",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 15
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162888/android/sticker.png?v=1",
+          "source_id": "923162888",
+          "sha256": "e712cd81e922f5a39f808ce33de78d4c80977cffefa0c41b0e157c2d2272960f",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 16
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162889/android/sticker.png?v=1",
+          "source_id": "923162889",
+          "sha256": "7f2c724bad1a0262d07078b0e7d837f9273dbb850c3d2982b4c663033f8c99c2",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 17
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162890/android/sticker.png?v=1",
+          "source_id": "923162890",
+          "sha256": "62447e2784cb6da67fb52b7db790cd2f31f0270de352c1e832df060211a0970e",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 18
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162891/android/sticker.png?v=1",
+          "source_id": "923162891",
+          "sha256": "dad958bef623b3d6c045334aed31ab3f95b30c393c35d2d110035e3ca090a4c0",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 19
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162892/android/sticker.png?v=1",
+          "source_id": "923162892",
+          "sha256": "411f4e17944f33a1080ba563c6fb829e14c50d406ba2551d942b22a39c16472e",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 20
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162893/android/sticker.png?v=1",
+          "source_id": "923162893",
+          "sha256": "d2eb934fd70be05d32e4a6dc221383255186b920e51388db9bc816e88ba5531b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 21
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162894/android/sticker.png?v=1",
+          "source_id": "923162894",
+          "sha256": "b81c771cb1f0b6378518a9be6b9d391c394fae9ecb88f96aea8721c3fb034cc2",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 22
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162895/android/sticker.png?v=1",
+          "source_id": "923162895",
+          "sha256": "b2093fb24de47913048c770779b90099a04bdedebdfb9b08ffef585b0041c60b",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 23
+        },
+        {
+          "url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/923162896/android/sticker.png?v=1",
+          "source_id": "923162896",
+          "sha256": "b748ee81b7c60ee50d696f36ea98d80097fe3aecd724d7ce2a419af6f20af381",
+          "dimensions": [
+            259,
+            224
+          ],
+          "index": 24
+        }
+      ],
+      "catalogue_sha256": "cd94484a95503151e7ad13606329cb314298c08faafdeb1ea03b1282afb18e08",
+      "chat_sha256": "39ac5456a0763976eae36df9039ab44084a28c279172a2d72aece5a101301d19",
+      "example": {
+        "message1": "返却本が届きました。",
+        "sticker1": 2,
+        "message2": "次はカウンターお願いできますか？",
+        "sticker2": 4
+      },
+      "material_state": "prepared",
+      "publication_verified": false,
+      "source_ownership_verified": true,
+      "sale_verified": true,
+      "visual_review": true,
+      "conversation_path": "stamps/20261229-37635386-chat.jpg",
+      "catalogue_path": "stamps/20261229-37635386-catalogue.jpg"
+    }
+  ]
+}
