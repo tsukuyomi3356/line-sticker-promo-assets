@@ -1,0 +1,335 @@
+{
+  "date_jst": "2026-12-31",
+  "owner_creator_id": "242076",
+  "official_listing": "https://store.line.me/stickershop/author/242076/ja",
+  "checked_at_utc": "2026-12-31T08:16:37.701Z",
+  "scope": "All 6 official author pages (208 sticker works); 42-day direct/manual/supplement active queue scan plus existing promotion ledger and legacy conversation catalogue. No matching candidate ID in these records. Prior lifetime publication not assumed.",
+  "works": [
+    {
+      "work_id": "37431918",
+      "title": "縁起物｜招き猫・だるまの幸運と応援",
+      "official_store": "https://store.line.me/stickershop/product/37431918/ja",
+      "sale_url": "https://line.me/S/sticker/37431918",
+      "sale_verified": true,
+      "owner_verified": true,
+      "official_static_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196385/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196386/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196387/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196388/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196389/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196390/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196391/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196392/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196393/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196394/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196395/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196396/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196397/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196398/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196399/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196400/android/sticker.png?v=1"
+      ],
+      "official_static_sticker_sha256": [
+        "5afa1afec07813b4a9f428b5db54c95783640a90e504a86fe3c346565702ffec",
+        "6be31c20ee6c3965414d7da8821ef4b82d68b68f70cf60a31792f5517e8b2e75",
+        "05e344e7c8f4c9f22bab940cd8df24ca3545addcba9db1d87cc55cb93b71ade3",
+        "770f69d04286d04c67e3e431432aa761654e3005721bf22133ce3c8dfd51b1bd",
+        "ccf0ed26d3e824ab467ba6a7979fbdc1f4fd03d768441981cdcd34781067f52b",
+        "542911aac879a0c125a17d41d63af5a516503f0e1dc5e89722ffd550f3409da9",
+        "42da159aa7da8ea5cdeca77a8ab495b21e75459312f62ff7c5b31cb81aa40818",
+        "ef6efb14a95f90e09e44dfaa0b8c4aa949d0495585dc3fc76ed47dcf7cc2924f",
+        "b7ed66e10f18d03d9caa46c00077b3f1b041bce306dc7ec6ce8b5a61848600c7",
+        "991e28b363ea03a260a5dedd20dce48d416d2006784894f71e3bc675f253a430",
+        "e692a771ce55fb5e726590a52db660b9bfd6ab6e1d5fbc4345675b0658002b6d",
+        "4d0934d8c01a42f262fef8a60a6679a3b2a7146746d3a6d4df70cb5f18053dfc",
+        "f82431d981920ef4a15c4b6d1aeb58f5730cb0c8fd7940ab6174d44a05ac3cc8",
+        "7268577d8f8ddce8a7810a130caf8a1416cc334dcbcaa006623d380ebcf307fe",
+        "5b8a5626adf42fdc55479ee82fd6839858e6607ce92798b001509e179fb5b136",
+        "4f15cb08c004f939bfb99abcaafcab505fa92786b6879ed410a01dff03bdf2b7"
+      ],
+      "sticker_count": 16,
+      "conversation_examples_indices": [
+        9,
+        15
+      ],
+      "image_review": "Actual collection images and fictional chat examples visually inspected",
+      "images": [
+        {
+          "role": "conversation",
+          "path": "stamps/20261231-37431918-chat.jpg",
+          "sha256": "b467935fdbf2fc51c0291376cdf456bdc2988ff7de1701498c4e8e94f0758102"
+        },
+        {
+          "role": "catalogue",
+          "path": "stamps/20261231-37431918-catalogue.jpg",
+          "sha256": "35066ebe152c65c9f138ca7246452840206b9593996856fb21eba0f8897d4480"
+        }
+      ]
+    },
+    {
+      "work_id": "37554938",
+      "title": "今夜のごはん相談｜家族・夫婦の夕食連絡",
+      "official_store": "https://store.line.me/stickershop/product/37554938/ja",
+      "sale_url": "https://line.me/S/sticker/37554938",
+      "sale_verified": true,
+      "owner_verified": true,
+      "official_static_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174281/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174282/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174283/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174284/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174285/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174286/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174287/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174288/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174289/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174290/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174291/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174292/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174293/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174294/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174295/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174296/android/sticker.png?v=1"
+      ],
+      "official_static_sticker_sha256": [
+        "46d355fd435bc0f9e8663612afdbf34642f75804e8bb050dc631503f8bc4b2b2",
+        "d66d63608fd7d0f65fa4727efde5507e32ef13312662ad3727dba238fa2ab5ee",
+        "cb6cf74432ffd176ec54864c676f66ce30ce9d300dec04d0428836d558061af2",
+        "70f8482fb976197e3d33da4bfcd0f7656b50ecb80f28429241675af0130699f0",
+        "64d750b265099c2de3ba8a055f346604452e97e3fd623279ffac42f0f03a5c2d",
+        "d4a205b35db2d3ce7771a0c458ecc774bc17c0ed8e9c6f7c28d54bdefd5d3d77",
+        "95314df81a053fe8c64c9922e46ee042b428349a5eabb4c13eca8bced2f561a7",
+        "6d9d07dcf5d016d8c9607252549da580359af5f87f52bb2753b89e3e4e8ba0cb",
+        "1735953599227764d02437f684287e021076fb2b493a6e75c5159b2e6032f492",
+        "d562d8e4da3f5e82c2ed8e2c72b0207083ca014c883cc26084ddef49aec0eb9d",
+        "7338225c90659264cb2d2d2a5976fabccd968237d4a3e2626044d9006f5b3b55",
+        "b1aee294150fd719de232a12e6b1cd01b08dbb83570b781560a66b1021b13e7d",
+        "46ec5d2cc015b2959dc456a67dab4f290e2f3d4e43af81214bcd47f9186a85a8",
+        "6f514e679cb9c339f9d13a1132c9fb67824f24822e0633fe51c778938ca12a01",
+        "85fcc0ba22c4ba59bd0d53ec90ac9ce34d29124de56c73e41b6cc8495b078b6a",
+        "2ff70777f9d54485d92424a9f5182af78f81cb6b3945ed6df1ef203726c66c19"
+      ],
+      "sticker_count": 16,
+      "conversation_examples_indices": [
+        11,
+        14
+      ],
+      "image_review": "Actual collection images and fictional chat examples visually inspected",
+      "images": [
+        {
+          "role": "conversation",
+          "path": "stamps/20261231-37554938-chat.jpg",
+          "sha256": "0f240ecab132f0a9be26adebf1c2436198ab90e988f9a920d95a8069f0fde9b6"
+        },
+        {
+          "role": "catalogue",
+          "path": "stamps/20261231-37554938-catalogue.jpg",
+          "sha256": "d114b6b29b9e3074f4ff3a8e38368457723017f3cd6214049117049217d04dd9"
+        }
+      ]
+    },
+    {
+      "work_id": "37554954",
+      "title": "ママからパパへ｜育児のお願い・連絡",
+      "official_store": "https://store.line.me/stickershop/product/37554954/ja",
+      "sale_url": "https://line.me/S/sticker/37554954",
+      "sale_verified": true,
+      "owner_verified": true,
+      "official_static_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174705/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174706/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174707/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174708/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174709/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174710/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174711/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174712/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174713/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174714/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174715/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174716/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174717/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174718/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174719/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/921174720/android/sticker.png?v=1"
+      ],
+      "official_static_sticker_sha256": [
+        "df1eb4a9650a99ce7a414ee8e28b3285aed9fc3689778f37d78605c2382f6617",
+        "360e854af43f7a9058dc4f05bc0ffc5f536208760b31b5a4672b0ada9db5f5c6",
+        "e8a76a04b94cc30cf5f2c184a96058d5d0d2c5ffbaf93af0afbfbe5b2c27446b",
+        "3b5db3a02d15e6a309e6845b1f512d130a94265348592a3d4e94c212fdaffe7f",
+        "22212beafee8bfb19620a9b728417a21d70e9fe41e144f9e6eb47a80484119d3",
+        "858fd819f3fe8fd0d2934348e1d2707985e6c312897002ccf9f925bf288a80f6",
+        "e58fa647a8d9fa4fd0a41d1b58fabd5d4ca9c8579ba2500926af00fad1179444",
+        "17033417c6e32cd09348b517143a677407d58d26aec7e45d153baf48250dbfc0",
+        "0fd4432768a6a23ecad887f7cd5aa0da3bdb7709e995dd2dfbd67e9affbe809e",
+        "6f173aea70f5c0516e4a43ec0fbeb1c6de068eda322fea04113179d6ec705fcb",
+        "229ab618c6ea6736cb5e1f3b007a82c665cb4eb41b7f905ad50bbebf8a451ee5",
+        "17980433d97c03d100f5731fc8149365d7724a4947217da84bd24365aa3660b9",
+        "88ef452e0b975a0da7921b7021cd5aae81147e3116e683c3ac5327ce1ddecfc9",
+        "b99c5bdd132eda504b0bc02472b16c48d352d5eb0e62700c6ed8c2b00e315b06",
+        "ce2a5c2c9fa386fdb2af2ad387ea419cd0df059852c09316455aed67d079fa5c",
+        "e44b64e5bd87f250b1ccb87db95a5c65c0c5b29c559b26e4bab84ab94a49523c"
+      ],
+      "sticker_count": 16,
+      "conversation_examples_indices": [
+        2,
+        15
+      ],
+      "image_review": "Actual collection images and fictional chat examples visually inspected",
+      "images": [
+        {
+          "role": "conversation",
+          "path": "stamps/20261231-37554954-chat.jpg",
+          "sha256": "dc97878717058dbe4913dd51c61dabd0d7a11121dd54e075d7c630e6e42f8357"
+        },
+        {
+          "role": "catalogue",
+          "path": "stamps/20261231-37554954-catalogue.jpg",
+          "sha256": "066d58cb364ac5841cbbca834b97128ed66edfe706151732a9ff37cd0e62109d"
+        }
+      ]
+    },
+    {
+      "work_id": "37492838",
+      "title": "予定変更も大丈夫！日程調整と返信",
+      "official_store": "https://store.line.me/stickershop/product/37492838/ja",
+      "sale_url": "https://line.me/S/sticker/37492838",
+      "sale_verified": true,
+      "owner_verified": true,
+      "official_static_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673817/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673818/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673819/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673820/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673821/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673822/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673823/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673824/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673825/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673826/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673827/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673828/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673829/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673830/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673831/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/919673832/android/sticker.png?v=1"
+      ],
+      "official_static_sticker_sha256": [
+        "73d0736c014fec8c20751855fb12e0f6a9e65f750785af9b121653950453881f",
+        "a23a5b1a1538539ccd9e56e9074085fdb87398ebb46fec04d7654a19c708207f",
+        "c62714cb22212bf9544629a81eca74d5243e9e6f25f3e35431a20e4bd0570a6e",
+        "a64b09aad035319f1dddbaf4479f80e13a1bba36b95c6c8a27e5516bbf2c6aa9",
+        "5f9374c136be9b343a8a870ac6cbadad5b464908edc605e6b7dbe71d5c2754eb",
+        "b271f65e5b6f070d8f809fe2ecea244f2015a3a76c2773594d369a27aab140e4",
+        "6e434138397bdb06df955bbf642abc9ea23d9bc04e67e1b88d205bee4955ec00",
+        "889a8975457cc689b52d0f3ec34aa3720dfe476d7bb393fe628a5e55587ecd73",
+        "903d4114ead66efc3fa63451dee250c9ac8e81349e56de1e540b0aa8b62b33c0",
+        "ea5f21b610afd5aea33f2932ea06842c48deff681cab28d2d77fd2aa2161b351",
+        "a904870f7576efcf7cc7dc1391e85a8ca6666a2356a180f81131ccfca6c2a473",
+        "e44df2c3d5e4de30935053ac8bad8a8ffb3b3b2523719674d884168a77d3673f",
+        "f00f2e912c97620c0dea54244f33aa7db88a23e9a5e1fea0c17dd9f797c08946",
+        "8535fd04e2514948ba02ce5439c3255f81cfdc09a1d3c33914d046e54493ea5e",
+        "76438c07190e0aad2a6a1520d951cc9c5287c2e969d7415674f835320544ea2c",
+        "813bf787eb3f3d8fcad67a6e55ac40c65f653e5b7f00ce6046752b96f989265f"
+      ],
+      "sticker_count": 16,
+      "conversation_examples_indices": [
+        1,
+        14
+      ],
+      "image_review": "Actual collection images and fictional chat examples visually inspected",
+      "images": [
+        {
+          "role": "conversation",
+          "path": "stamps/20261231-37492838-chat.jpg",
+          "sha256": "acffafd00a4f6f50f8ac57f8e9ba4a35cbb5229d837ef5337396d16bf008b9e7"
+        },
+        {
+          "role": "catalogue",
+          "path": "stamps/20261231-37492838-catalogue.jpg",
+          "sha256": "a54e986f4a0edbe112b6bddfd79392f3630b62f1b97839a1d91b4aa98c084705"
+        }
+      ]
+    },
+    {
+      "work_id": "37431938",
+      "title": "会話をやさしく終える2｜またね・返信不要",
+      "official_store": "https://store.line.me/stickershop/product/37431938/ja",
+      "sale_url": "https://line.me/S/sticker/37431938",
+      "sale_verified": true,
+      "owner_verified": true,
+      "official_static_sticker_sources": [
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196881/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196882/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196883/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196884/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196885/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196886/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196887/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196888/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196889/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196890/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196891/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196892/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196893/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196894/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196895/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196896/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196897/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196898/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196899/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196900/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196901/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196902/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196903/android/sticker.png?v=1",
+        "https://stickershop.line-scdn.net/stickershop/v1/sticker/918196904/android/sticker.png?v=1"
+      ],
+      "official_static_sticker_sha256": [
+        "fb47dfd7c7bb5cd8326b3396f6c67e78c613e4cf4deb311d35a7b09fe8bc969b",
+        "ab6a1e23b9f1d3759ecb70ebadf1dfa3698f0180b424bc0a1db4c43b4eb45816",
+        "1494a14e2cbbe2fd8bfcc2a59de287bc8a2ff6feee24e790b9b9a4e8c7ff002c",
+        "d36febd931127bbb1a602fc369f647b78b73b6ade89d3f93148afccf72a23639",
+        "88a5f39621149a9b95c6ffb384622fe5128b942462abede8d5fa9900c46da60a",
+        "40d4238008d50a8ed754d0f262c2ebd2ec85e95cc301d7714755e705b7dee0ee",
+        "330e2c733bf7d9be2bde2f2f3701fea9dd7d8967c7bcc3312ca4ad3e6f430292",
+        "672dc7a6bce45a818db4fe6c0441947f689e942c970cce8b15367f32413f04f6",
+        "387d2dbed8756b28a7a59108bbde84136657a9073b1aa331d6c617b455af257e",
+        "24d1dc15648087f8caedc936f9049240d3104ca16d438f4e7e7492f22bb41c34",
+        "185fabbfd1f8c6c8e4ee17c22e3291e78d347016be95acc5a80a7f9e2c4a5e5d",
+        "24254d91a37d4072c425b392cceaa8d5c16182a5bfafa3ce804186f0f53cae3b",
+        "a4d18d506dd52526d1b10f22cc4931fff970f63b7b8d0daedc9c9698b527077a",
+        "f3f9a2686e3fa7578c587c5c037b5313ed3fd5c18552febb79e7ce063ad95015",
+        "7788893c6c893c9b2831d99588f9c893ee645e6a162807e3b2bd2c65186607e0",
+        "36da5ada2b986af313dbdd62449efee0a43102fa006657f41bcfd0fe6aefd4d7",
+        "6deaaf01b4121712a2f1fec339d1930ae53646cc8778f10a2e580c7417985ab6",
+        "379840f30179eca24694bc5a424d1077d9eb68856d701fc58fedc7378335880f",
+        "678d60847087f95f1adeca5e31184c6a392c9c78a832c5e1d89b798e1f11f5d9",
+        "d3b986f1c0968cbe222a0087dc6c981a9a21209c6d407e4cb29412297c9cfe7e",
+        "25de187aa68a644eccf2eb299c1300f03d3c0a6a226fcd941dd507a9639240df",
+        "d6bb07eed4fe4c466b398277907f3c6b7c8d2398dabafb86cc2fe7e969149001",
+        "ee06ae124e7bdcb0e4a829302641fc672d3a435b069a1e920b8cd1d9463d9165",
+        "5224d5ce77670eac371b967a56f7ca5e163b3b57eb2d4434d439d006f0a4faf7"
+      ],
+      "sticker_count": 24,
+      "conversation_examples_indices": [
+        3,
+        8
+      ],
+      "image_review": "Actual collection images and fictional chat examples visually inspected",
+      "images": [
+        {
+          "role": "conversation",
+          "path": "stamps/20261231-37431938-chat.jpg",
+          "sha256": "5505764f028a051ff5b871e979b4f501a15a3d7766841e6b410fbbf6d965bae1"
+        },
+        {
+          "role": "catalogue",
+          "path": "stamps/20261231-37431938-catalogue.jpg",
+          "sha256": "b8cda112004d8ea8b530ad06fd63589f0e1c373d76642bbf3da864278b664398"
+        }
+      ]
+    }
+  ]
+}
